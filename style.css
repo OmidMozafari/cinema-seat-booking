@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #1e1f2f, #2a2c45);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+.movie-container {
+  margin: 20px 0;
+}
+
+.movie-container select {
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 14px;
+  padding: 8px 15px;
+  backdrop-filter: blur(10px);
+  outline: none;
+}
+
+.container {
+  perspective: 1000px;
+  margin-bottom: 30px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.seat {
+  background: #3a3d5a;
+  height: 14px;
+  width: 18px;
+  margin: 4px;
+  border-radius: 6px 6px 3px 3px;
+  transition: 0.2s ease;
+}
+
+.seat.selected {
+  background: #00ff73;
+  box-shadow: 0 0 10px #00ff73;
+}
+
+.seat.occupied {
+  background: #abad1b;
+}
+
+.seat:not(.occupied):hover {
+  cursor: pointer;
+  transform: scale(1.25);
+  background: #7ef9ff;
+}
+
+.seat:nth-of-type(2) {
+  margin-right: 20px;
+}
+
+.seat:nth-last-of-type(2) {
+  margin-left: 20px;
+}
+
+.showcase {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 10px 15px;
+  border-radius: 10px;
+  color: #ccc;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+}
+
+.showcase li {
+  display: flex;
+  align-items: center;
+}
+
+.showcase li small {
+  margin-left: 6px;
+}
+
+.row {
+  display: flex;
+}
+
+.screen {
+  background: linear-gradient(to bottom, #fff, #ddd);
+  height: 80px;
+  width: 100%;
+  margin: 20px 0;
+  transform: rotateX(-45deg);
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
+  border-radius: 10px;
+}
+
+p.text {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+p.text span {
+  color: #00d4ff;
+  font-weight: bold;
+}
